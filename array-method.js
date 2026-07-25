@@ -113,7 +113,12 @@ const array1 = [1, 2, 3, 4, 5];
 //   return ele % 2 === 0;
 // };
 
-
 const even = (element) => element % 2 === 0;
 
-console.log(array1.some(even))
+// console.log(array1.some(even));
+
+const arr2 = [1, 2, 3, 4];
+
+const update = arr2.with(0, 5).with(1, 10).with(2, 15).with(3, 20);
+console.log(arr2);
+console.log(update);
