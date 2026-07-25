@@ -1,0 +1,11 @@
+# 1. Check what files you changed
+git status
+
+# 2. Stage all changes
+git add .
+
+# 3. Commit with a meaningful message
+git commit -m "describe what you changed"
+
+# 4. Push to GitHub
+git push origin main

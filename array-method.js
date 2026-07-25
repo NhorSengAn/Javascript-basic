@@ -120,5 +120,13 @@ const even = (element) => element % 2 === 0;
 const arr2 = [1, 2, 3, 4];
 
 const update = arr2.with(0, 5).with(1, 10).with(2, 15).with(3, 20);
-console.log(arr2);
-console.log(update);
+// console.log(arr2);
+// console.log(update);
+
+const arr3 = [5, 12, 50, 130, 44];
+const reversArr3 = arr3.toReversed();
+const found = arr3.findLast((ele) => {
+  return ele >= 45;
+});
+
+console.log(reversArr3);
